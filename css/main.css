@@ -1,0 +1,108 @@
+/* css/style.css */
+:root {
+    --bs-primary: #28a745; 
+    --bs-secondary: #6c757d;
+    --bs-light: #f8f8f8;
+    --bs-dark: #343a40;
+    --bs-font-sans-serif: 'Roboto', sans-serif;
+    --bs-body-font-size: 1rem;
+}
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* General font family and giving color */
+body {
+    font-family: var(--bs-font-sans-serif);
+    color: #333;
+}
+/* Navbar section */
+.navbar-brand {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+/* Buttons and Links section*/
+.btn-primary {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-primary:hover, .btn-primary:focus {
+    background-color: #161d17;
+    transform: scale(1.05);
+}
+.nav-link:hover, .nav-link:focus {
+    color: var(--bs-primary);
+}
+a.text-decoration-none:hover, a.text-decoration-none:focus {
+    text-decoration: underline;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Menu Image and there size adjustment */
+.menu-image {
+    max-width: 300px;
+    height: auto;
+}
+/* Background img*/
+.bg-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.bg-overlay {
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 2rem 0;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+header.bg-image {
+    min-height: 400px;
+}
+footer.bg-image {
+    min-height: 200px;
+}
+
+/* Media Queries used for mobile */
+@media (min-width: 768px) {
+    .display-4 {
+        font-size: 3.5rem;
+    }
+    .lead {
+        font-size: 1.5rem;
+    }
+    header.bg-image {
+        min-height: 500px;
+    }
+    .menu-image {
+        max-width: 250px; 
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+    .menu-image {
+        max-width: 300px; 
+    }
+}
+.placeholder-image {
+    width: 100%;         
+    height: 200px;      
+    background-color: #f0f0f0;  
+    overflow: hidden;
+    position: relative;
+}
+
+.placeholder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   
+}

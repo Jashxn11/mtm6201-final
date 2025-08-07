@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table - Fresh Kitchen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+
+   <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container d-flex justify-content-between align-items-center">
+
+  <!-- Fresh kitchen name used as logo -->
+    <a class="navbar-brand" href="index.html">Fresh Kitchen</a>
+
+    <!-- Toggler (Mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- nav section -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+
+      <!-- Menu section -->
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+
+    </div>
+
+    <!-- Book Button -->
+    <div class="d-none d-lg-block">
+      <a href="book.html" class="btn btn-primary">Book a Table</a>
+    </div>
+  </div>
+</nav>
+    <!-- Header -->
+    <header class="bg-light py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 animate__animated animate__fadeIn">Book Your Table</h1>
+            <p class="lead">We look forward to welcoming you to Fresh Kitchen. Opens today at 5:00 PM.</p>
+            <p class="text-muted">For parties larger than 6, please call us at (343) 555 111.</p>
+        </div>
+    </header>
+    <!-- Main Content -->
+    <main id="main-content" class="py-5">
+        <!-- Section 1: Booking  -->
+        <section class="container mb-5">
+      <h2 class="h3 mb-4 animate__animated animate__fadeIn">Find a Table</h2>
+ <div class="row align-items-center">
+    <div class="col-12 col-md-4 mb-4 mb-md-0">
+        <picture>
+        <source media="(min-width: 768px)" srcset="images/booking-image-lg.jpg">
+        <img src="images/booking-image.jpg" alt="Cozy dining area at Fresh Kitchen" class="img-fluid rounded animate__animated animate__fadeIn" loading="lazy">
+        </picture>
+        </div>
+    <div class="col-12 col-md-8">
+        <form class="row g-3" id="booking-form" novalidate>
+            <div class="col-md-6">
+            <label for="guests" class="form-label">Number of Guests</label>
+            <select id="guests" class="form-select" aria-describedby="guestsHelp" required>
+         <option value="1">1 Guest</option>
+         <option value="2">2 Guests</option>
+         <option value="3">3 Guests</option>
+         <option value="4">4 Guests</option>
+         <option value="5">5 Guests</option>
+         <option value="6">6 Guests</option>
+            </select>
+            <div id="guestsHelp" class="form-text">Maximum 6 guests online; call for larger parties.</div>
+            </div>
+            <div class="col-md-6">
+            <label for="date" class="form-label">Date</label>
+            <input type="date" id="date" class="form-control" value="2025-08-05" min="2025-08-05" required>
+            </div>
+            <div class="col-md-6">
+            <label for="time" class="form-label">Time</label>
+              <input type="time" id="time" class="form-control" min="17:00" max="22:00" required>
+                </div>
+                <div class="col-md-6">
+    <label for="name" class="form-label">Full Name</label>
+    <input type="text" id="name" class="form-control" required>
+      </div>
+        <div class="col-12">
+    <label for="phone" class="form-label">Phone Number</label>
+     <input type="tel" id="phone" class="form-control" pattern="[0-9]{10}" placeholder="1234567890" required>
+         </div>
+            <div class="col-12">
+            <label for="requests" class="form-label">Special Requests (Optional)</label>
+        <textarea id="requests" class="form-control" rows="3" aria-describedby="requestsHelp"></textarea>
+        <div id="requestsHelp" class="form-text">E.g., dietary needs or seating preferences.</div>
+            </div>
+            <div class="col-12 text-center">
+             <button type="submit" class="btn btn-primary">Book Now</button>
+            </div>
+            </form>
+         </div>
+        </div>
+        </section>
+        <!-- Contact Info -->
+        <section class="container mb-5">
+            <h2 class="h3 mb-4 animate__animated animate__fadeIn">Contact Us</h2>
+            <p><strong>Phone:</strong> (343) 555 111 <br><strong>Email:</strong> <a href="mailto:info@freshkitchen.com">info@freshkitchen.com</a><br><strong>Website:</strong> <a href="https://freshkitchen.com">freshkitchen.com</a></p>
+        </section>
+
+        <!-- Opening hours-->
+        <section class="container text-center">
+            <h2 class="h3 mb-4 animate__animated animate__fadeIn">Our Hours</h2>
+            <p>Today (Tuesday): 5:00 PM - 10:00 PM<br>Friday - Saturday: 5:00 PM - 11:00 PM<br>Sunday: 4:00 PM - 9:00 PM</p>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+<div class="container">
+    <div class="row">
+    <div class="col-md-4">
+        <h4>Contact</h4>
+        <p>Ottawa, Kanata<br>(343) 555 111 <br><a href="https://freshkitchen.com" class="text-white">freshkitchen.com</a></p>
+        </div>
+        <div class="col-md-4">
+         <h4>Hours</h4>
+            <p>Today: 5:00 PM - 10:00 PM<br>Friday - Saturday: 5:00 PM - 11:00 PM<br>Sunday: 4:00 PM - 9:00 PM</p>
+        </div>
+        <div class="col-md-4">
+            <h4>Follow Us</h4>
+            <a href="#" class="text-white me-2">Facebook</a>
+            <a href="#" class="text-white me-2">Instagram</a>
+            <a href="#" class="text-white">Twitter</a>
+            </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
